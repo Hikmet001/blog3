@@ -1,0 +1,5 @@
+{
+  "/api/categories/route": "app/api/categories/route.js",
+  "/api/blogs/pagination/[page]/route": "app/api/blogs/pagination/[page]/route.js",
+  "/blogs/page": "app/blogs/page.js"
+}

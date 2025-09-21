@@ -1,0 +1,1 @@
+self.__NEXT_FONT_MANIFEST="{\"pages\":{},\"app\":{\"/Users/amin/Desktop/STEP 2024-25/Blog_Amin_NextJs/app/layout\":[\"static/media/569ce4b8f30dc480-s.p.woff2\"]},\"appUsingSizeAdjust\":true,\"pagesUsingSizeAdjust\":false}"
